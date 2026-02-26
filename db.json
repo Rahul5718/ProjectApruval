@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": "ADM02",
+      "name": "jon",
+      "role": "Admin",
+      "email": "jon@clg.edu",
+      "password": "123"
+    },
+    {
+      "id": "abce",
+      "name": "Alex",
+      "email": "Alex@gmail.com",
+      "password": "123",
+      "role": "Project In-charge"
+    },
+    {
+      "id": "891a",
+      "name": "max",
+      "email": "max@gmail.com",
+      "password": "123",
+      "role": "Student"
+    },
+    {
+      "id": "4a4c",
+      "name": "VECNA",
+      "email": "hod@gmail.com",
+      "password": "123",
+      "role": "HOD"
+    },
+    {
+      "id": "26d3",
+      "name": "nanci",
+      "email": "nanci@gmail.com",
+      "password": "123",
+      "role": "Student"
+    }
+  ],
+  "projects": [
+    {
+      "id": "421e",
+      "title": "moodsync",
+      "abstract": "smart music player",
+      "code": "wergfd",
+      "report": "",
+      "studentId": "891a",
+      "currentLevel": "HOD",
+      "status": "Approved",
+      "inchargeName": "Project In-charge",
+      "inchargeEmail": "",
+      "rejectionReason": "",
+      "lastFeedback": "",
+      "hodOverride": true,
+      "comments": "HOD Override: Approved",
+      "finalDecisionBy": "HOD"
+    },
+    {
+      "id": "5047",
+      "title": "my data",
+      "abstract": "ahahs",
+      "code": "an",
+      "report": "",
+      "studentId": "26d3",
+      "currentLevel": "HOD",
+      "status": "Approved",
+      "inchargeName": "Project In-charge",
+      "inchargeEmail": "No Email",
+      "inchargeDecision": "Approve",
+      "rejectionReason": "",
+      "lastFeedback": "",
+      "updatedAt": "2026-02-09T15:22:45.284Z",
+      "hodOverride": true,
+      "comments": "HOD Override: Approved",
+      "finalDecisionBy": "HOD"
+    }
+  ],
+  "notifications": []
+}
